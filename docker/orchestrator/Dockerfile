@@ -1,4 +1,4 @@
-FROM python:3.12-slim@sha256:c3d81d25b3154142b0b42eb1e61300024426268edeb5b5a26dd7ddf64d9daf28
+FROM python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
 # Runs as root (the image default) because it needs to read
 # /var/run/docker.sock, which is only accessible to root/the docker group on
 # the host — see the security note on the `orchestrator` service in
